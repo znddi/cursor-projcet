@@ -38,3 +38,13 @@ coverage/
 *.log
 .cache/
 
+# Python pickle and joblib files
+*.pkl
+*.pickle
+*.joblib
+*.pkl.gz
+*.pickle.gz
+**/*.pkl
+**/*.pickle
+**/*.joblib
+
