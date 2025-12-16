@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.env
+.nyc_output
+coverage
+.DS_Store
+*.md
+.vscode
+.idea
+client/node_modules
+client/build
+client/.env
+
